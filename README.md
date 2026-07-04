@@ -1,4 +1,4 @@
-# basic-blockchain
+# Basic_Blockchain_Implementation
 
 A minimal, from-scratch Blockchain implementation in Python demonstrating:
 
